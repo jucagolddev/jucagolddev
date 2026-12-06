@@ -37,7 +37,7 @@
   <!-- Top Telemetry Header Bar -->
   <circle cx="30" cy="27" r="3.5" fill="#22C55E" class="pulse" />
   <text x="42" y="31" fill="#F0F6FC" class="mono" font-size="11" font-weight="700" letter-spacing="0.8">LIVE ENGINEERING TELEMETRY <tspan fill="#8B949E" font-weight="500" letter-spacing="0">· @jucagolddev</tspan></text>
-  <text x="876" y="31" text-anchor="end" fill="#8B949E" class="mono" font-size="10.5">Synced 05/12/2026 12:30 CET · GitHub Actions</text>
+  <text x="876" y="31" text-anchor="end" fill="#8B949E" class="mono" font-size="10.5">Synced 06/12/2026 12:25 CET · GitHub Actions</text>
 
   <line x1="24" y1="45" x2="876" y2="45" stroke="#222C3C" stroke-width="1" />
 
@@ -148,8 +148,8 @@
     <line x1="16" y1="66" x2="408" y2="66" stroke="#263042" stroke-width="0.8" opacity="0.8" />
 
     <!-- Area + Polyline -->
-    <path d="M 16 66 L 51.6 66 L 87.3 66 L 122.9 66 L 158.5 66 L 194.2 66 L 229.8 66 L 265.5 66 L 301.1 35 L 336.7 61.9 L 372.4 61.9 L 408 66 L 408 66 L 16 66 Z" fill="url(#areaGrad_dark)" />
-    <path d="M 16 66 L 51.6 66 L 87.3 66 L 122.9 66 L 158.5 66 L 194.2 66 L 229.8 66 L 265.5 66 L 301.1 35 L 336.7 61.9 L 372.4 61.9 L 408 66" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 16 66 L 51.6 66 L 87.3 66 L 122.9 66 L 158.5 66 L 194.2 66 L 229.8 66 L 265.5 35 L 301.1 61.9 L 336.7 61.9 L 372.4 66 L 408 66 L 408 66 L 16 66 Z" fill="url(#areaGrad_dark)" />
+    <path d="M 16 66 L 51.6 66 L 87.3 66 L 122.9 66 L 158.5 66 L 194.2 66 L 229.8 66 L 265.5 35 L 301.1 61.9 L 336.7 61.9 L 372.4 66 L 408 66" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Data Nodes -->
     <circle cx="16" cy="66" r="2" fill="#818CF8" opacity="0.75" />
@@ -159,11 +159,11 @@
         <circle cx="158.5" cy="66" r="2" fill="#818CF8" opacity="0.75" />
         <circle cx="194.2" cy="66" r="2" fill="#818CF8" opacity="0.75" />
         <circle cx="229.8" cy="66" r="2" fill="#818CF8" opacity="0.75" />
-        <circle cx="265.5" cy="66" r="2" fill="#818CF8" opacity="0.75" />
-        <circle cx="301.1" cy="35" r="6.5" fill="#38BDF8" opacity="0.22" />
-        <circle cx="301.1" cy="35" r="3.5" fill="#38BDF8" stroke="#111824" stroke-width="1.5" />
+        <circle cx="265.5" cy="35" r="6.5" fill="#38BDF8" opacity="0.22" />
+        <circle cx="265.5" cy="35" r="3.5" fill="#38BDF8" stroke="#111824" stroke-width="1.5" />
+        <circle cx="301.1" cy="61.9" r="2" fill="#818CF8" opacity="0.75" />
         <circle cx="336.7" cy="61.9" r="2" fill="#818CF8" opacity="0.75" />
-        <circle cx="372.4" cy="61.9" r="2" fill="#818CF8" opacity="0.75" />
+        <circle cx="372.4" cy="66" r="2" fill="#818CF8" opacity="0.75" />
         <circle cx="408" cy="66" r="2" fill="#818CF8" opacity="0.75" />
   </g>
 </svg>
